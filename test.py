@@ -1,2 +1,8 @@
+x = 10
 
-#Update this file
+def func():
+
+    y = x + 1
+    print(y)
+
+func()

@@ -1,7 +1,10 @@
 import os
 import time
 
+import allure
 import pytest
+from allure_commons.model2 import Attachment
+from allure_commons.types import AttachmentType
 
 from pageObjects.LoginPage import Login
 from testCases.conftest import setup
@@ -9,13 +12,14 @@ from utilities.readProperties import ReadConfig
 from utilities.customLogger import LogGen
 from utilities import excel_utils
 
-
+@allure.severity(allure.severity_level.NORMAL)
 class Test_002_DDT_login:
 
    baseURL=ReadConfig.getApplicationURL()
    path=".//testData//LoginData.xlsx"
    logger=LogGen.loggen()
 
+   @allure.severity(allure.severity_level.MINOR)
    @pytest.mark.regression
    def test_DDT_login(self,setup):
        self.logger.info("*****Verifying the login test********")
@@ -61,6 +65,7 @@ class Test_002_DDT_login:
            assert True
        else:
           self.logger.info("****Login DDT test Failed*****")
+          allure.attach(self.driver.get_screenshot_as_png(),name="testLoginScreen",attachment_type=AttachmentType.PNG)
           self.driver.close()
           assert False
 

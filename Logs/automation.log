@@ -143,3 +143,24 @@
 2025-07-31 11:46:33 - INFO - *****Test_001_login********
 2025-07-31 11:46:33 - INFO - *****Verifying Home Page Title********
 2025-07-31 11:46:35 - INFO - *****Home Page title is passed********
+2025-08-01 18:20:21 - INFO - *****Verifying the login test********
+2025-08-01 18:20:21 - INFO - *****Verifying the login test********
+2025-08-01 18:20:30 - INFO - *****passed********
+2025-08-01 18:20:37 - INFO - *****passed********
+2025-08-01 18:20:42 - INFO - *****passed********
+2025-08-01 18:20:47 - INFO - *****passed********
+2025-08-01 18:20:47 - INFO - ****Login DDT test passed*****
+2025-08-01 18:21:35 - INFO - *****Verifying the login test********
+2025-08-01 18:21:35 - INFO - *****Verifying the login test********
+2025-08-01 18:21:43 - INFO - *****passed********
+2025-08-01 18:21:50 - INFO - *****passed********
+2025-08-01 18:21:56 - INFO - *****Failed********
+2025-08-01 18:22:02 - INFO - *****passed********
+2025-08-01 18:22:02 - INFO - ****Login DDT test Failed*****
+2025-08-01 18:29:49 - INFO - *****Verifying the login test********
+2025-08-01 18:29:49 - INFO - *****Verifying the login test********
+2025-08-01 18:29:58 - INFO - *****passed********
+2025-08-01 18:30:05 - INFO - *****passed********
+2025-08-01 18:30:11 - INFO - *****Failed********
+2025-08-01 18:30:18 - INFO - *****passed********
+2025-08-01 18:30:18 - INFO - ****Login DDT test Failed*****

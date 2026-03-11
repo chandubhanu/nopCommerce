@@ -1,0 +1,7 @@
+INFO     nopCommerceLogger:test_login_ddt.py:25 *****Verifying the login test********
+INFO     nopCommerceLogger:test_login_ddt.py:26 *****Verifying the login test********
+INFO     nopCommerceLogger:test_login_ddt.py:47 *****passed********
+INFO     nopCommerceLogger:test_login_ddt.py:59 *****passed********
+INFO     nopCommerceLogger:test_login_ddt.py:59 *****passed********
+INFO     nopCommerceLogger:test_login_ddt.py:59 *****passed********
+INFO     nopCommerceLogger:test_login_ddt.py:63 ****Login DDT test passed*****
